@@ -72,7 +72,7 @@
 ```text
 《Guns 'n Goblins Demo》非官方简体中文补丁 v1.0
 
-项目与下载：<替换为 GitHub 仓库地址>
+项目与下载：https://github.com/similarsoul/GunsNGoblinsDemo-ChinesePatch
 安装器 SHA-256：18A05307DD56728FDD2E495164C8D93D078A11F0169AB17CE9E9430B2F5352A9
 
 功能：
@@ -101,5 +101,6 @@
 副标题：`中文方框已修复`
 
 角标：`免费 / 开源`
+
 
 
