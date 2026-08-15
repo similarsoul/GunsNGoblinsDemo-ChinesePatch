@@ -86,7 +86,7 @@ $installerSource = [regex]::Replace(
 $generatedSource = Join-Path $buildRoot 'GunsNGoblinsChineseInstaller.generated.cs'
 Set-Content -LiteralPath $generatedSource -Value $installerSource -Encoding ASCII
 
-$output = Join-Path $repoRoot 'dist\枪炮哥布林Demo一键汉化_v1.0.exe'
+$output = Join-Path $repoRoot 'dist\GunsNGoblinsDemo-ChinesePatch-v1.0.exe'
 $manifest = Join-Path $repoRoot 'src\Installer\app.manifest'
 $installerArguments = @(
     '/nologo', '/target:winexe', '/platform:anycpu', '/optimize+',
@@ -111,4 +111,5 @@ Set-Content -LiteralPath (Join-Path $repoRoot 'dist\SHA256SUMS.txt') -Encoding U
 
 Write-Host "Build complete: $output"
 Write-Host "SHA-256: $installerHash"
+
 

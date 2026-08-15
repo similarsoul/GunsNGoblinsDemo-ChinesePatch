@@ -21,6 +21,7 @@
 
 ```text
 SHA-256  18A05307DD56728FDD2E495164C8D93D078A11F0169AB17CE9E9430B2F5352A9
-文件     枪炮哥布林Demo一键汉化_v1.0.exe
+文件     GunsNGoblinsDemo-ChinesePatch-v1.0.exe
 ```
+
 

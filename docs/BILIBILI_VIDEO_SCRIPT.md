@@ -33,7 +33,7 @@
 
 ### 0:15～0:35 下载与校验
 
-画面：打开 GitHub Releases，下载 `枪炮哥布林Demo一键汉化_v1.0.exe`，展示 SHA-256 所在位置。
+画面：打开 GitHub Releases，下载 `GunsNGoblinsDemo-ChinesePatch-v1.0.exe`，展示 SHA-256 所在位置。
 
 口播：
 
@@ -101,4 +101,5 @@
 副标题：`中文方框已修复`
 
 角标：`免费 / 开源`
+
 

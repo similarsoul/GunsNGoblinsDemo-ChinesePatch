@@ -14,7 +14,7 @@
 
 ## 下载与安装
 
-1. 前往 [Releases](../../releases/latest) 下载 `枪炮哥布林Demo一键汉化_v1.0.exe`。
+1. 前往 [Releases](../../releases/latest) 下载 `GunsNGoblinsDemo-ChinesePatch-v1.0.exe`。
 2. 完全关闭游戏。
 3. 双击安装器并允许管理员权限请求。
 4. 安装器会自动查找 Steam 目录；未找到时，手动选择 `Guns 'n Goblins Demo` 文件夹。
@@ -108,4 +108,5 @@ Preloaded translation glyphs: ... missing: 0, success: True
 ## 免责声明
 
 这是玩家制作的非官方项目，与游戏开发者、发行商、Valve 或 Steam 无关联。项目不包含游戏本体。游戏名称及相关素材的权利归原权利人所有。
+
 
