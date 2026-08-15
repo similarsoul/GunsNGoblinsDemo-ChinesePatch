@@ -1,0 +1,8 @@
+/build/
+/vendor/
+*.user
+*.suo
+*.pdb
+*.log
+/dist/*.exe
+!/dist/SHA256SUMS.txt
